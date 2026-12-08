@@ -1,0 +1,6 @@
+Fitur,Definisi,Jenis,Maks_Waktu_Dipakai
+lag_1 .. lag_4,y[t-1] .. y[t-4],Autoregresif,t-1
+diff_1,y[t-1] - y[t-2],Momentum lag,t-1
+"roll_mean_4, roll_std_4",Mean & SD 4 minggu dari y.shift(1),Bergulir tergeser,t-1
+"roll_mean_8, roll_std_8",Mean & SD 8 minggu dari y.shift(1),Bergulir tergeser,t-1
+"week_sin, week_cos",sin/cos(2*pi*week/52),Kalender eksogen,Diketahui di muka

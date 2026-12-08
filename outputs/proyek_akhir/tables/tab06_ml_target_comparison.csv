@@ -1,0 +1,7 @@
+Model,Target,FeatureSet,Params,alpha,max_depth,learning_rate,n_estimators,min_samples_leaf,max_features,RMSE,MAE,MASE_lag1,MASE_s52,MAPE
+M1: Ridge,diff,F3_lengkap,"{""alpha"": 10.0}",10.0,,,,,,5.706685438334632,4.276294441981288,0.6744381685374576,0.5291498316085362,15.993265358262793
+M1: Ridge,level,F2_kalender,"{""alpha"": 30.0}",30.0,,,,,,5.724302086191913,4.331376993219099,0.6831255438992878,0.5359657614065209,16.729557184146774
+M2: Random Forest,level,F2_kalender,"{""n_estimators"": 100, ""max_depth"": 3, ""min_samples_leaf"": 2, ""max_features"": ""sqrt""}",,3.0,,100.0,2.0,sqrt,5.605773377914844,4.628583878224407,0.7299996939184881,0.5727422217946394,17.799704659990777
+M2: Random Forest,diff,F3_lengkap,"{""n_estimators"": 200, ""max_depth"": 3, ""min_samples_leaf"": 4, ""max_features"": ""sqrt""}",,3.0,,200.0,4.0,sqrt,6.8404781493834905,5.576079206249968,0.8794344492659902,0.6899855501194092,21.36983543923459
+M3: XGBoost,level,F2_kalender,"{""learning_rate"": 0.03, ""max_depth"": 4, ""n_estimators"": 40}",,4.0,0.03,40.0,,,5.795380930325712,4.815749104817709,0.759518562263531,0.59590209758863,18.642827892171983
+M3: XGBoost,diff,F3_lengkap,"{""learning_rate"": 0.03, ""max_depth"": 2, ""n_estimators"": 120}",,2.0,0.03,120.0,,,6.956560526723958,5.617381307825682,0.885948433305538,0.695096283346596,21.350818743369206

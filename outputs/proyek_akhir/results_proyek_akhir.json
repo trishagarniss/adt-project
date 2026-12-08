@@ -1,0 +1,692 @@
+{
+  "env": {
+    "python": "3.12.4",
+    "os": "Windows-11-10.0.26300-SP0",
+    "random_seed": 42,
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "scipy": "1.17.1",
+    "statsmodels": "0.14.6",
+    "scikit_learn": "1.8.0",
+    "xgboost": "3.2.0",
+    "matplotlib": "3.9.2"
+  },
+  "split": {
+    "total": 116,
+    "train": 92,
+    "val": 12,
+    "test": 12,
+    "train_range": [
+      "2022-08-08",
+      "2024-05-06"
+    ],
+    "val_range": [
+      "2024-05-13",
+      "2024-07-29"
+    ],
+    "test_range": [
+      "2024-08-05",
+      "2024-10-21"
+    ]
+  },
+  "descriptive": [
+    {
+      "Blok": "Latih (0:92)",
+      "n": 92,
+      "Mulai": "2022-08-08",
+      "Akhir": "2024-05-06",
+      "Mean": 24.50390786749483,
+      "SD": 8.642297928958248,
+      "Min": 9.691666666666666,
+      "Q1": 17.635565476190475,
+      "Median": 23.453869047619047,
+      "Q3": 30.142857142857146,
+      "Max": 47.25595238095238,
+      "Pencilan_IQR_Train": 0,
+      "Pencilan_Z3_Train": 0
+    },
+    {
+      "Blok": "Validasi (92:104)",
+      "n": 12,
+      "Mulai": "2024-05-13",
+      "Akhir": "2024-07-29",
+      "Mean": 25.4874503968254,
+      "SD": 6.718993417389616,
+      "Min": 15.769047619047617,
+      "Q1": 21.40892857142857,
+      "Median": 25.476190476190474,
+      "Q3": 28.852083333333333,
+      "Max": 38.61369047619048,
+      "Pencilan_IQR_Train": 0,
+      "Pencilan_Z3_Train": 0
+    },
+    {
+      "Blok": "Uji (104:116)",
+      "n": 12,
+      "Mulai": "2024-08-05",
+      "Akhir": "2024-10-21",
+      "Mean": 16.881597222222222,
+      "SD": 4.830055976655665,
+      "Min": 11.232738095238094,
+      "Q1": 14.463095238095239,
+      "Median": 15.992857142857144,
+      "Q3": 17.119047619047617,
+      "Max": 30.718452380952378,
+      "Pencilan_IQR_Train": 0,
+      "Pencilan_Z3_Train": 0
+    },
+    {
+      "Blok": "Pra-uji (Latih+Val, 0:104)",
+      "n": 104,
+      "Mulai": "2022-08-08",
+      "Akhir": "2024-07-29",
+      "Mean": 24.61739354395604,
+      "SD": 8.42072684455727,
+      "Min": 9.691666666666666,
+      "Q1": 17.71369047619048,
+      "Median": 23.60029761904762,
+      "Q3": 30.07619047619048,
+      "Max": 47.25595238095238,
+      "Pencilan_IQR_Train": 0,
+      "Pencilan_Z3_Train": 0
+    },
+    {
+      "Blok": "Keseluruhan (0:116)",
+      "n": 116,
+      "Mulai": "2022-08-08",
+      "Akhir": "2024-10-21",
+      "Mean": 23.817138752052543,
+      "SD": 8.446268570933459,
+      "Min": 9.691666666666666,
+      "Q1": 16.510565476190475,
+      "Median": 22.84970238095238,
+      "Q3": 29.472619047619048,
+      "Max": 47.25595238095238,
+      "Pencilan_IQR_Train": 0,
+      "Pencilan_Z3_Train": 0
+    }
+  ],
+  "stationarity": [
+    {
+      "Cakupan": "Latih (0:92)",
+      "Seri": "Level (y_t)",
+      "Uji": "ADF (H0: unit root)",
+      "Statistik": -2.9676761031759256,
+      "p_value": 0.038025303703213734,
+      "Lag": 2,
+      "n": 89,
+      "Kesimpulan_alpha_5pct": "Stasioner (tolak H0)"
+    },
+    {
+      "Cakupan": "Latih (0:92)",
+      "Seri": "Level (y_t)",
+      "Uji": "KPSS (H0: stasioner)",
+      "Statistik": 0.1539288861223035,
+      "p_value": 0.1,
+      "Lag": 4,
+      "n": 92,
+      "Kesimpulan_alpha_5pct": "Stasioner (gagal tolak H0)"
+    },
+    {
+      "Cakupan": "Latih (0:92)",
+      "Seri": "Diferensiasi pertama (Δy_t)",
+      "Uji": "ADF (H0: unit root)",
+      "Statistik": -7.781286578141157,
+      "p_value": 8.404069727588491e-12,
+      "Lag": 3,
+      "n": 87,
+      "Kesimpulan_alpha_5pct": "Stasioner (tolak H0)"
+    },
+    {
+      "Cakupan": "Latih (0:92)",
+      "Seri": "Diferensiasi pertama (Δy_t)",
+      "Uji": "KPSS (H0: stasioner)",
+      "Statistik": 0.16417585792475417,
+      "p_value": 0.1,
+      "Lag": 32,
+      "n": 91,
+      "Kesimpulan_alpha_5pct": "Stasioner (gagal tolak H0)"
+    },
+    {
+      "Cakupan": "Pra-uji (0:104, ref)",
+      "Seri": "Level (y_t)",
+      "Uji": "ADF (H0: unit root)",
+      "Statistik": -3.143899523441416,
+      "p_value": 0.02347044158442384,
+      "Lag": 2,
+      "n": 101,
+      "Kesimpulan_alpha_5pct": "Stasioner (tolak H0)"
+    },
+    {
+      "Cakupan": "Pra-uji (0:104, ref)",
+      "Seri": "Level (y_t)",
+      "Uji": "KPSS (H0: stasioner)",
+      "Statistik": 0.13235391104696667,
+      "p_value": 0.1,
+      "Lag": 4,
+      "n": 104,
+      "Kesimpulan_alpha_5pct": "Stasioner (gagal tolak H0)"
+    },
+    {
+      "Cakupan": "Pra-uji (0:104, ref)",
+      "Seri": "Diferensiasi pertama (Δy_t)",
+      "Uji": "ADF (H0: unit root)",
+      "Statistik": -8.220193964861032,
+      "p_value": 6.460730848805731e-13,
+      "Lag": 3,
+      "n": 99,
+      "Kesimpulan_alpha_5pct": "Stasioner (tolak H0)"
+    },
+    {
+      "Cakupan": "Pra-uji (0:104, ref)",
+      "Seri": "Diferensiasi pertama (Δy_t)",
+      "Uji": "KPSS (H0: stasioner)",
+      "Statistik": 0.21978465189120105,
+      "p_value": 0.1,
+      "Lag": 39,
+      "n": 103,
+      "Kesimpulan_alpha_5pct": "Stasioner (gagal tolak H0)"
+    }
+  ],
+  "stl_strength": {
+    "train_ft": 0.48095187246430615,
+    "train_fs": 0.935656200509478,
+    "trainval_ft": 0.963090640782846,
+    "trainval_fs": 0.9991819709680918
+  },
+  "classical_diagnostics": [
+    {
+      "Model": "K1: SES",
+      "n_resid": 104,
+      "Parameter_Utama": "smoothing_level=0.336; initial_level=22.724; use_boxcox=0.000; remove_bias=0.000",
+      "LB10_Q": 7.822287863007435,
+      "LB10_p": 0.6461906888521669,
+      "LB20_Q": 18.81199104439145,
+      "LB20_p": 0.5340753145992063,
+      "JB_p": 0.7336951320705835,
+      "ARCH5_p": 0.01500275188792508,
+      "Kesimpulan_LB20": "White noise (p > 0.05)"
+    },
+    {
+      "Model": "K2: ARIMA(1, 0, 1)",
+      "n_resid": 102,
+      "Parameter_Utama": "intercept=3.603; ar.L1=0.853; ma.L1=-0.523; sigma2=51.591",
+      "LB10_Q": 7.790569028723572,
+      "LB10_p": 0.6492853987235161,
+      "LB20_Q": 18.754956988244196,
+      "LB20_p": 0.5378015775721795,
+      "JB_p": 0.2725330157364691,
+      "ARCH5_p": 0.008501631985105776,
+      "Kesimpulan_LB20": "White noise (p > 0.05)"
+    },
+    {
+      "Model": "K3: SARIMA(0, 1, 1)(1, 0, 0)[52]",
+      "n_resid": 51,
+      "Parameter_Utama": "ma.L1=-0.353; ar.S.L52=0.116; sigma2=26.992",
+      "LB10_Q": 7.564578057202642,
+      "LB10_p": 0.6712842291157992,
+      "LB20_Q": 23.327573272065006,
+      "LB20_p": 0.2729976832975651,
+      "JB_p": 0.3952082835101345,
+      "ARCH5_p": 0.6617179201334874,
+      "Kesimpulan_LB20": "White noise (p > 0.05)"
+    }
+  ],
+  "locked_models": [
+    {
+      "Kode": "M2",
+      "Kelompok": "ML",
+      "Model": "M2: Random Forest",
+      "Spesifikasi_Terkunci": "F2_kalender | target=level | {\"n_estimators\": 100, \"max_depth\": 3, \"min_samples_leaf\": 2, \"max_features\": \"sqrt\"}",
+      "RMSE": 5.605773377914844,
+      "MAE": 4.628583878224407,
+      "MASE_lag1": 0.7299996939184881,
+      "MASE_s52": 0.5727422217946394,
+      "MAPE": 17.799704659990777,
+      "Peringkat_Validasi": 1
+    },
+    {
+      "Kode": "M1",
+      "Kelompok": "ML",
+      "Model": "M1: Ridge",
+      "Spesifikasi_Terkunci": "F3_lengkap | target=diff | {\"alpha\": 10.0}",
+      "RMSE": 5.706685438334632,
+      "MAE": 4.276294441981288,
+      "MASE_lag1": 0.6744381685374576,
+      "MASE_s52": 0.5291498316085362,
+      "MAPE": 15.993265358262793,
+      "Peringkat_Validasi": 2
+    },
+    {
+      "Kode": "M3",
+      "Kelompok": "ML",
+      "Model": "M3: XGBoost",
+      "Spesifikasi_Terkunci": "F2_kalender | target=level | {\"learning_rate\": 0.03, \"max_depth\": 4, \"n_estimators\": 40}",
+      "RMSE": 5.795380930325712,
+      "MAE": 4.815749104817709,
+      "MASE_lag1": 0.759518562263531,
+      "MASE_s52": 0.59590209758863,
+      "MAPE": 18.642827892171983,
+      "Peringkat_Validasi": 3
+    },
+    {
+      "Kode": "K2",
+      "Kelompok": "Klasik",
+      "Model": "K2: ARIMA(1, 0, 1)",
+      "Spesifikasi_Terkunci": "order=(1, 0, 1), trend=c",
+      "RMSE": 5.851068349549019,
+      "MAE": 4.868138148294251,
+      "MASE_lag1": 0.7677811295430137,
+      "MASE_s52": 0.6023847320072508,
+      "MAPE": 20.609273741561758,
+      "Peringkat_Validasi": 4
+    },
+    {
+      "Kode": "K3",
+      "Kelompok": "Klasik",
+      "Model": "K3: SARIMA(0, 1, 1)(1, 0, 0)[52]",
+      "Spesifikasi_Terkunci": "order=(0, 1, 1), seasonal=(1, 0, 0, 52)",
+      "RMSE": 5.98412458228833,
+      "MAE": 5.014574410174961,
+      "MASE_lag1": 0.7908764064492829,
+      "MASE_s52": 0.6205047946846142,
+      "MAPE": 20.727053403703906,
+      "Peringkat_Validasi": 5
+    },
+    {
+      "Kode": "K1",
+      "Kelompok": "Klasik",
+      "Model": "K1: SES",
+      "Spesifikasi_Terkunci": "ETS (SES)",
+      "RMSE": 6.082894948546221,
+      "MAE": 5.220897365595633,
+      "MASE_lag1": 0.8234167467062746,
+      "MASE_s52": 0.6460352530286474,
+      "MAPE": 22.594179921848877,
+      "Peringkat_Validasi": 6
+    },
+    {
+      "Kode": "B1",
+      "Kelompok": "Pembanding",
+      "Model": "Naif (lag-1)",
+      "Spesifikasi_Terkunci": "y_hat[t] = y[t-1]",
+      "RMSE": 7.145955259829949,
+      "MAE": 5.8173611111111105,
+      "MASE_lag1": 0.9174883597774428,
+      "MASE_s52": 0.7198418383286717,
+      "MAPE": 22.672499548360125,
+      "Peringkat_Validasi": 7
+    },
+    {
+      "Kode": "B2",
+      "Kelompok": "Pembanding",
+      "Model": "Naif Musiman (m=52)",
+      "Spesifikasi_Terkunci": "y_hat[t] = y[t-52]",
+      "RMSE": 7.946858004418145,
+      "MAE": 6.68045634920635,
+      "MASE_lag1": 1.0536119077585435,
+      "MASE_s52": 0.8266414766829999,
+      "MAPE": 26.58210300239255,
+      "Peringkat_Validasi": 8
+    }
+  ],
+  "k_star": "K2: ARIMA(1, 0, 1)",
+  "m_star": "M2: Random Forest",
+  "test_comparison": [
+    {
+      "Kode": "M1",
+      "Kelompok": "ML",
+      "Model": "M1: Ridge",
+      "Peringkat_Val": 2,
+      "Val_RMSE": 5.706685438334632,
+      "Uji_RMSE": 4.514935023476115,
+      "Uji_MAE": 3.0359412192810917,
+      "Uji_MASE_lag1": 0.48346269671991454,
+      "Uji_MASE_s52": 0.39132339888306505,
+      "Uji_MAPE": 16.703282630909978
+    },
+    {
+      "Kode": "M2",
+      "Kelompok": "ML",
+      "Model": "M2: Random Forest",
+      "Peringkat_Val": 1,
+      "Val_RMSE": 5.605773377914844,
+      "Uji_RMSE": 4.907118027937909,
+      "Uji_MAE": 4.043276040523188,
+      "Uji_MASE_lag1": 0.6438771362632797,
+      "Uji_MASE_s52": 0.521165730334748,
+      "Uji_MAPE": 24.604450623631248
+    },
+    {
+      "Kode": "K1",
+      "Kelompok": "Klasik",
+      "Model": "K1: SES",
+      "Peringkat_Val": 6,
+      "Val_RMSE": 6.082894948546221,
+      "Uji_RMSE": 5.288168371831363,
+      "Uji_MAE": 3.8437661516858643,
+      "Uji_MASE_lag1": 0.6121059055599318,
+      "Uji_MASE_s52": 0.4954495249896749,
+      "Uji_MAPE": 21.781602404467986
+    },
+    {
+      "Kode": "B1",
+      "Kelompok": "Pembanding",
+      "Model": "Naif (lag-1)",
+      "Peringkat_Val": 7,
+      "Val_RMSE": 7.145955259829949,
+      "Uji_RMSE": 5.4275478994759165,
+      "Uji_MAE": 3.8104662698412697,
+      "Uji_MASE_lag1": 0.6068030193990283,
+      "Uji_MASE_s52": 0.4911572735906452,
+      "Uji_MAPE": 20.956600058362753
+    },
+    {
+      "Kode": "K2",
+      "Kelompok": "Klasik",
+      "Model": "K2: ARIMA(1, 0, 1)",
+      "Peringkat_Val": 4,
+      "Val_RMSE": 5.851068349549019,
+      "Uji_RMSE": 5.433590790670761,
+      "Uji_MAE": 4.452777873759579,
+      "Uji_MASE_lag1": 0.7090888272376838,
+      "Uji_MASE_s52": 0.5739492454480138,
+      "Uji_MAPE": 26.623228278592702
+    },
+    {
+      "Kode": "K3",
+      "Kelompok": "Klasik",
+      "Model": "K3: SARIMA(0, 1, 1)(1, 0, 0)[52]",
+      "Peringkat_Val": 5,
+      "Val_RMSE": 5.98412458228833,
+      "Uji_RMSE": 5.433623312939768,
+      "Uji_MAE": 4.0165941214602325,
+      "Uji_MASE_lag1": 0.6396281368222123,
+      "Uji_MASE_s52": 0.5177265137945439,
+      "Uji_MAPE": 22.188670446626958
+    },
+    {
+      "Kode": "M3",
+      "Kelompok": "ML",
+      "Model": "M3: XGBoost",
+      "Peringkat_Val": 3,
+      "Val_RMSE": 5.795380930325712,
+      "Uji_RMSE": 6.298946835241127,
+      "Uji_MAE": 5.731603271242172,
+      "Uji_MASE_lag1": 0.9127371625131788,
+      "Uji_MASE_s52": 0.7387858694058972,
+      "Uji_MAPE": 37.0455009207797
+    },
+    {
+      "Kode": "B2",
+      "Kelompok": "Pembanding",
+      "Model": "Naif Musiman (m=52)",
+      "Peringkat_Val": 8,
+      "Val_RMSE": 7.946858004418145,
+      "Uji_RMSE": 8.585117187026912,
+      "Uji_MAE": 6.223214285714287,
+      "Uji_MASE_lag1": 0.9910244446530431,
+      "Uji_MASE_s52": 0.802153003094057,
+      "Uji_MAPE": 36.62576623436386
+    }
+  ],
+  "dm_tests": [
+    {
+      "Pasangan_Uji": "Utama: K* vs M* (Kuadratik / RMSE)",
+      "Model_1": "K2: ARIMA(1, 0, 1)",
+      "Model_2": "M2: Random Forest",
+      "Loss": "squared",
+      "DM_stat": 1.2396853210749486,
+      "p_value": 0.2408876640919777,
+      "Signifikan_5pct": "Tidak (p >= 0.05)",
+      "Catatan": "Selisih belum terbukti signifikan (kuasa uji rendah pada n=12, bukan berarti setara)"
+    },
+    {
+      "Pasangan_Uji": "Ketahanan: K* vs M* (Absolut / MAE)",
+      "Model_1": "K2: ARIMA(1, 0, 1)",
+      "Model_2": "M2: Random Forest",
+      "Loss": "abs",
+      "DM_stat": 0.7432582936776259,
+      "p_value": 0.4729014824326614,
+      "Signifikan_5pct": "Tidak (p >= 0.05)",
+      "Catatan": "Selisih belum terbukti signifikan (kuasa uji rendah pada n=12, bukan berarti setara)"
+    },
+    {
+      "Pasangan_Uji": "K* vs Naif (lag-1) (Kuadratik)",
+      "Model_1": "K2: ARIMA(1, 0, 1)",
+      "Model_2": "Naif (lag-1)",
+      "Loss": "squared",
+      "DM_stat": 0.006321337588531288,
+      "p_value": 0.995069522000682,
+      "Signifikan_5pct": "Tidak (p >= 0.05)",
+      "Catatan": "Selisih belum terbukti signifikan (kuasa uji rendah pada n=12, bukan berarti setara)"
+    },
+    {
+      "Pasangan_Uji": "M* vs Naif (lag-1) (Kuadratik)",
+      "Model_1": "M2: Random Forest",
+      "Model_2": "Naif (lag-1)",
+      "Loss": "squared",
+      "DM_stat": -0.47253637311681734,
+      "p_value": 0.6457805276838533,
+      "Signifikan_5pct": "Tidak (p >= 0.05)",
+      "Catatan": "Selisih belum terbukti signifikan (kuasa uji rendah pada n=12, bukan berarti setara)"
+    },
+    {
+      "Pasangan_Uji": "Terbaik Uji vs Naif (lag-1) (Kuadratik)",
+      "Model_1": "M1: Ridge",
+      "Model_2": "Naif (lag-1)",
+      "Loss": "squared",
+      "DM_stat": -0.9571653514205852,
+      "p_value": 0.359048092346127,
+      "Signifikan_5pct": "Tidak (p >= 0.05)",
+      "Catatan": "Selisih belum terbukti signifikan (kuasa uji rendah pada n=12, bukan berarti setara)"
+    }
+  ],
+  "multistep_12w": [
+    {
+      "Model": "M1: Ridge",
+      "Horizon": "12-langkah (asal tunggal)",
+      "RMSE": 4.634104228100097,
+      "MAE": 2.9413116163283135,
+      "MASE_lag1": 0.4683932735234014,
+      "MASE_s52": 0.3791259368152043,
+      "MAPE": 16.181313579339886
+    },
+    {
+      "Model": "Naif (konstan)",
+      "Horizon": "12-langkah (asal tunggal)",
+      "RMSE": 4.643271123307041,
+      "MAE": 2.76860119047619,
+      "MASE_lag1": 0.44088976070707453,
+      "MASE_s52": 0.35686409905702826,
+      "MAPE": 14.982891961522935
+    },
+    {
+      "Model": "M2: Random Forest",
+      "Horizon": "12-langkah (asal tunggal)",
+      "RMSE": 4.706439488729454,
+      "MAE": 3.3753704946420986,
+      "MASE_lag1": 0.537515585415361,
+      "MASE_s52": 0.4350747788080486,
+      "MAPE": 19.88840349433787
+    },
+    {
+      "Model": "K3: SARIMA(0, 1, 1)(1, 0, 0)[52]",
+      "Horizon": "12-langkah (asal tunggal)",
+      "RMSE": 4.812248101772169,
+      "MAE": 3.0282172867622847,
+      "MASE_lag1": 0.482232688305684,
+      "MASE_s52": 0.390327807958311,
+      "MAPE": 16.534712110724232
+    },
+    {
+      "Model": "M3: XGBoost",
+      "Horizon": "12-langkah (asal tunggal)",
+      "RMSE": 5.1541471834333255,
+      "MAE": 4.2711278476412335,
+      "MASE_lag1": 0.6801617152999849,
+      "MASE_s52": 0.5505351209661634,
+      "MAPE": 26.355344805960556
+    },
+    {
+      "Model": "K1: SES",
+      "Horizon": "12-langkah (asal tunggal)",
+      "RMSE": 5.464324479834432,
+      "MAE": 4.731918654367441,
+      "MASE_lag1": 0.7535409904416659,
+      "MASE_s52": 0.6099296255491172,
+      "MAPE": 29.67572920405414
+    },
+    {
+      "Model": "K2: ARIMA(1, 0, 1)",
+      "Horizon": "12-langkah (asal tunggal)",
+      "RMSE": 6.9944476466570285,
+      "MAE": 6.730712397291474,
+      "MASE_lag1": 1.0718416897449856,
+      "MASE_s52": 0.8675679342817395,
+      "MAPE": 43.246977571020714
+    }
+  ],
+  "test_dates": [
+    "2024-08-05",
+    "2024-08-12",
+    "2024-08-19",
+    "2024-08-26",
+    "2024-09-02",
+    "2024-09-09",
+    "2024-09-16",
+    "2024-09-23",
+    "2024-09-30",
+    "2024-10-07",
+    "2024-10-14",
+    "2024-10-21"
+  ],
+  "test_actual": [
+    14.502380952380953,
+    15.520238095238096,
+    16.08452380952381,
+    11.232738095238094,
+    13.858928571428573,
+    15.901190476190477,
+    17.788690476190474,
+    30.718452380952378,
+    19.570833333333333,
+    16.160119047619048,
+    16.895833333333332,
+    14.345238095238095
+  ],
+  "test_predictions": {
+    "Naif (lag-1)": [
+      16.463690476190475,
+      14.502380952380953,
+      15.520238095238096,
+      16.08452380952381,
+      11.232738095238094,
+      13.858928571428573,
+      15.901190476190477,
+      17.788690476190474,
+      30.718452380952378,
+      19.570833333333333,
+      16.160119047619048,
+      16.895833333333332
+    ],
+    "Naif Musiman (m=52)": [
+      19.760714285714286,
+      15.945833333333335,
+      15.383928571428571,
+      18.523809523809526,
+      14.765476190476189,
+      15.698809523809524,
+      13.651785714285714,
+      14.479761904761904,
+      18.811309523809523,
+      31.60833333333333,
+      30.82916666666667,
+      23.722619047619048
+    ],
+    "K1: SES": [
+      19.79252857571712,
+      17.863027739364867,
+      17.001688556291572,
+      16.669275221751803,
+      14.699631611702124,
+      14.39155233973801,
+      14.936661582513066,
+      15.953351604001192,
+      21.219947572597423,
+      20.60708516748972,
+      19.03076464617352,
+      18.285310255394492
+    ],
+    "K2: ARIMA(1, 0, 1)": [
+      20.041732443282648,
+      18.715638250446247,
+      18.368879790064906,
+      18.395685087172687,
+      16.514503015344495,
+      16.522396522574,
+      17.266784954761896,
+      18.277201911224484,
+      23.84007206275971,
+      22.241794665807518,
+      20.316088181084947,
+      19.58541228494513
+    ],
+    "K3: SARIMA(0, 1, 1)(1, 0, 0)[52]": [
+      16.724463672380075,
+      14.80327941419073,
+      15.210308837566046,
+      16.147081293092313,
+      12.518877097318025,
+      13.498630340256847,
+      14.818165656301051,
+      16.846875811946884,
+      26.91884973503074,
+      23.313588472947586,
+      18.6818516304232,
+      16.9445508588475
+    ],
+    "M1: Ridge": [
+      17.24422501915171,
+      16.226723097623434,
+      15.797697260466169,
+      15.694469329690307,
+      15.0153005693388,
+      16.011294495736852,
+      16.4256864457952,
+      17.583288876126552,
+      23.03317307002052,
+      18.8984104995479,
+      19.09958200054438,
+      18.410622465440454
+    ],
+    "M2: Random Forest": [
+      17.90055797637925,
+      17.349275558060416,
+      18.02026905612874,
+      19.416898932718922,
+      18.754932065531506,
+      18.94042217050302,
+      20.450033598593684,
+      19.30347685536258,
+      22.251720813003576,
+      18.89680460557334,
+      18.87941648783333,
+      18.10471998207695
+    ],
+    "M3: XGBoost": [
+      18.70465660095215,
+      18.68033218383789,
+      19.831850051879883,
+      24.44384002685547,
+      20.436891555786133,
+      21.33139991760254,
+      23.71511459350586,
+      22.679515838623047,
+      23.62128257751465,
+      20.114023208618164,
+      21.669471740722656,
+      20.052154541015625
+    ]
+  }
+}
