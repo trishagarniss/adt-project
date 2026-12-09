@@ -8,9 +8,9 @@ AR, ARMA, ARIMA, SARIMA, dan Fourier-ARIMA, lalu meramalkan 12 minggu ke depan.
 
 - Trisha Garnis W (L0224012)
 - Kunto Rossindu H (L0224020)
-- Maulana Naufal H (L02240XX)
-- Michael Christian S. G. (L02240XX)
-- Raihan Ade (L02240XX)
+- Maulana Naufal H (L0224051)
+- Michael Christian S. G. (L0224035)
+- Raihan Ade (L0224019)
 
 ## Data
 
