@@ -4,5 +4,6 @@ __pycache__/
 .env
 *.log
 .ipynb_checkpoints/
+backups/
 ~$*.docx
 Project 1.pdf

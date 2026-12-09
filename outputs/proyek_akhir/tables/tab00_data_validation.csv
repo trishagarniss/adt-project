@@ -1,0 +1,10 @@
+Pemeriksaan,Hasil,Status
+Sumber berkas,pm25_surakarta_weekly_model.csv,PASS
+Jumlah observasi total (min 104 mingguan),116 minggu,PASS
+Rentang waktu deret,2022-08-08 s.d. 2024-10-21,PASS
+Frekuensi & kontinuitas waktu,7D seragam (0 celah minggu),PASS
+Duplikasi timestamp,0 duplikat,PASS
+Nilai hilang (missing values),0 nilai hilang,PASS
+Cakupan jam per minggu,100% (168/168 jam di semua minggu),PASS
+Target univariat & satuan,"pm25 (ug/m3, seluruh nilai > 0)",PASS
+Pembagian berurutan (Train | Val | Test),92 | 12 | 12 minggu,PASS
