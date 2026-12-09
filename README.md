@@ -16,7 +16,13 @@ reanalisis/model CAMS global melalui Open-Meteo Air Quality API. Proyek ini menc
 - Kunto Rossindu Hidayattullah (`L0224020`)
 - Michael Christian Shan Geraldo (`L0224035`)
 - Maulana Naufal Habibie (`L0224051`)
-- **Nomor Kelompok & Pembagian Peran:** `[TBD — menunggu konfirmasi dosen/kelompok]`
+- **Nomor Kelompok:** Kelompok 3
+- **Pembagian Peran:**
+  - Trisha Garnis Wahningyun (`L0224012`): Akuisisi dan validasi data Open-Meteo, pemeriksaan homogenitas rasio PM10/PM2,5, serta koordinasi tim
+  - Raihan Ade Alfattah (`L0224009`): Integrasi pipeline model Ridge dan XGBoost, pelaksanaan uji Diebold–Mariano, serta finalisasi laporan
+  - Kunto Rossindu Hidayattullah (`L0224020`): Eksplorasi blok latih, dekomposisi harmonik dan STL, serta uji ADF dan KPSS
+  - Michael Christian Shan Geraldo (`L0224035`): Rekayasa fitur kausal, audit kebocoran data, serta evaluasi peramalan multi-step 12 minggu
+  - Maulana Naufal Habibie (`L0224051`): Pemodelan klasik ETS, ARIMA, dan SARIMA, analisis ablasi, serta diagnostik residual
 
 ## Data
 

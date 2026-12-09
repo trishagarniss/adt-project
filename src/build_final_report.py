@@ -46,19 +46,19 @@ ACCESS_DATE = "29 Oktober 2026"
 # Identitas final 5 anggota sesuai konfirmasi kelompok (urutan resmi)
 MEMBERS = [
     ("Trisha Garnis Wahningyun", "L0224012"),
-    ("Raihan Ade Alfattah", "L0224019"),
+    ("Raihan Ade Alfattah", "L0224009"),
     ("Kunto Rossindu Hidayattullah", "L0224020"),
     ("Michael Christian Shan Geraldo", "L0224035"),
     ("Maulana Naufal Habibie", "L0224051"),
 ]
 
-# Rekomendasi draf peran (menunggu konfirmasi final kelompok)
+# Pembagian peran resmi anggota Kelompok 3
 DRAFT_ROLES = [
-    ("Trisha Garnis Wahningyun", "L0224012", "[TBD — Draf: Akuisisi data Open-Meteo, kontrol homogenitas PM10/PM2,5, koordinasi]"),
-    ("Raihan Ade Alfattah", "L0224019", "[TBD — Draf: Integrasi pipeline ML Ridge/XGBoost, uji DM, dan finalisasi]"),
-    ("Kunto Rossindu Hidayattullah", "L0224020", "[TBD — Draf: Eksplorasi blok latih, dekomposisi harmonik/STL, uji ADF/KPSS]"),
-    ("Michael Christian Shan Geraldo", "L0224035", "[TBD — Draf: Rekayasa fitur kausal, uji anti-kebocoran, evaluasi multi-step 12w]"),
-    ("Maulana Naufal Habibie", "L0224051", "[TBD — Draf: Pemodelan klasik ETS/ARIMA/SARIMA, ablasi, dan diagnostik residual]"),
+    ("Trisha Garnis Wahningyun", "L0224012", "Akuisisi dan validasi data Open-Meteo, pemeriksaan homogenitas rasio PM10/PM2,5, serta koordinasi tim"),
+    ("Raihan Ade Alfattah", "L0224009", "Integrasi pipeline model Ridge dan XGBoost, pelaksanaan uji Diebold–Mariano, serta finalisasi laporan"),
+    ("Kunto Rossindu Hidayattullah", "L0224020", "Eksplorasi blok latih, dekomposisi harmonik dan STL, serta uji ADF dan KPSS"),
+    ("Michael Christian Shan Geraldo", "L0224035", "Rekayasa fitur kausal, audit kebocoran data, serta evaluasi peramalan multi-step 12 minggu"),
+    ("Maulana Naufal Habibie", "L0224051", "Pemodelan klasik ETS, ARIMA, dan SARIMA, analisis ablasi, serta diagnostik residual"),
 ]
 
 TABLES = 0
@@ -616,7 +616,7 @@ def build_cover(doc: Document) -> None:
     p_oleh.alignment = WD_ALIGN_PARAGRAPH.CENTER
     p_oleh.paragraph_format.space_before = Pt(8)
     p_oleh.paragraph_format.space_after = Pt(4)
-    ro = p_oleh.add_run("Disusun Oleh — Kelompok [TBD]:")
+    ro = p_oleh.add_run("Disusun Oleh — Kelompok 3:")
     ro.font.name = TNR
     ro.font.size = Pt(12)
     ro.bold = True
@@ -749,7 +749,7 @@ def build_bab2(doc: Document, res: dict, raw_info: dict, ratios: pd.DataFrame) -
     body(
         doc,
         "Target penelitian adalah deret univariat konsentrasi rata-rata mingguan PM2,5 (µg/m³) pada koordinat Kota Surakarta "
-        "(-7,5545° LS; 110,8060° BT; grid API 7,60° LS, 110,80° BT; zona waktu Asia/Jakarta). Data mentah jam-jaman diunduh "
+        "(7,5545° LS; 110,8060° BT; grid API 7,60° LS, 110,80° BT; zona waktu Asia/Jakarta). Data mentah jam-jaman diunduh "
         f"pada {ACCESS_DATE} dari Open-Meteo Air Quality API (https://open-meteo.com/en/docs/air-quality-api) yang mendistribusikan "
         "keluaran grid reanalisis atmosfer global CAMS EAC4 (https://ads.atmosphere.copernicus.eu/datasets/cams-global-reanalysis-eac4). "
         "Data CAMS merepresentasikan model grid atmosfer, bukan instrumen AQMS darat. Agregasi ke rata-rata mingguan penuh setiap "
@@ -1090,7 +1090,7 @@ def build_bab4(doc: Document, res: dict) -> None:
         doc,
         "Sebanyak 22 kandidat klasik (3 ETS, 12 ARIMA, dan 7 SARIMA dengan `enforce_stationarity=True, enforce_invertibility=True`) "
         "bersama 2 pembanding wajib dievaluasi pada 12 minggu validasi (`2024-05-13` s.d. `2024-07-29`). Tabel 6 merangkum "
-        "peringkat kandidat terbaik dari tiap keluarga klasik beserta pembandingnya (rekap penuh 24 baris tersedia pada Lampiran C, Tabel 16). "
+        "peringkat kandidat terbaik dari tiap keluarga klasik beserta pembandingnya (rekap penuh 24 baris tersedia pada Lampiran C, Tabel 17). "
         "Seluruh keluarga klasik yang lolos uji autokorelasi residual mampu mengalahkan `Naif (lag-1)` (RMSE = 7,1460 µg/m³) maupun "
         "`Naif Musiman (m=52)` (RMSE = 7,9469 µg/m³).",
     )
@@ -1185,7 +1185,7 @@ def build_bab4(doc: Document, res: dict) -> None:
         doc,
         "Ketika ketiga pemenang keluarga klasik (K1, K2, K3) diestimasi ulang pada keseluruhan data pra-uji (`0:104`, n = 104) "
         "untuk pemeriksaan parameter dan diagnostik residual (Tabel 8 dan Gambar 4; rincian standar error, z-statistik, dan interval "
-        "kepercayaan 95% dimuat pada Lampiran C, Tabel 17), seluruh model konvergen dan memenuhi syarat white noise Ljung-Box pada lag 10 "
+        "kepercayaan 95% dimuat pada Lampiran C, Tabel 18), seluruh model konvergen dan memenuhi syarat white noise Ljung-Box pada lag 10 "
         "maupun lag 20 (K1 p = 0,5341; K2 df=2 p = 0,3863; K3 df=3 p = 0,1582) serta lolos normalitas Jarque-Bera (p = 0,146–0,734) "
         "maupun Shapiro-Wilk (p = 0,107–0,473). Meski demikian, uji ARCH-LM 5 lag menolak homoskedastisitas pada ketiga model "
         "(K1 p = 0,0150; K2 p = 0,0075; K3 p = 0,0103), tampak dari klaster volatilitas residual awal 2023 pada Gambar 4. Selain itu, "
@@ -1211,7 +1211,7 @@ def build_bab4(doc: Document, res: dict) -> None:
         "Diagnostik residual dan akar stasioneritas model klasik terpilih pada data Pra-uji (n = 104)",
         ["Model", "n_res (df)", "Min Root AR", "Ringkasan Estimasi Parameter", "LB20 p", "JB p", "ARCH5 p"],
         tab8_rows,
-        "Hasil pengolahan penulis (tab03_classical_params_diag.csv). Detail SE, z-stat, p-value, & CI 95% ada di Tabel 17.",
+        "Hasil pengolahan penulis (tab03_classical_params_diag.csv). Detail SE, z-stat, p-value, & CI 95% ada di Tabel 18.",
         widths=[2.8, 1.5, 1.4, 5.2, 1.3, 1.3, 1.5],
         font_size=8.1,
         left_cols={0, 3},
@@ -1730,17 +1730,15 @@ def build_lampiran(doc: Document, res: dict) -> None:
     heading(doc, "LAMPIRAN A. PEMBAGIAN PERAN ANGGOTA", 1, center=True)
     body(
         doc,
-        "Proyek akhir dikerjakan oleh lima anggota kelompok Program Studi Sains Data UNS dengan daftar identitas final pada Tabel 16. "
-        "Nomor kelompok dan pembagian peran final belum ditetapkan secara resmi dan saat ini masih berstatus `[TBD]`; kolom lingkup "
-        "tugas pada tabel menyajikan draf rekomendasi berdasarkan kontribusi komponen kerja untuk dimintakan konfirmasi anggota.",
+        "Proyek akhir dikerjakan oleh lima anggota Kelompok 3 Program Studi Sains Data UNS dengan daftar identitas dan pembagian peran resmi pada Tabel 16.",
         first_line=False,
     )
     add_table(
         doc,
-        "Identitas resmi anggota kelompok dan draf rekomendasi pembagian peran [TBD]",
-        ["No.", "Nama Lengkap", "NIM", "Status Nomor Kelompok & Rekomendasi Peran"],
+        "Identitas resmi anggota Kelompok 3 dan pembagian peran",
+        ["No.", "Nama Lengkap", "NIM", "Peran"],
         [[str(i + 1), nm, nim, role] for i, (nm, nim, role) in enumerate(DRAFT_ROLES)],
-        "Dokumentasi tim kelompok [Nomor Kelompok & Pembagian Peran: TBD menunggu konfirmasi final].",
+        "Dokumentasi tim Kelompok 3 Program Studi Sains Data UNS.",
         widths=[1.0, 4.3, 2.2, 7.5],
         font_size=8.8,
         left_cols={1, 3},
