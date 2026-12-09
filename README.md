@@ -12,7 +12,7 @@ reanalisis/model CAMS global melalui Open-Meteo Air Quality API. Proyek ini menc
 ## Tim Penyusun
 
 - Trisha Garnis Wahningyun (`L0224012`)
-- Raihan Ade Alfattah (`L0224019`)
+- Raihan Ade Alfattah (`L0224009`)
 - Kunto Rossindu Hidayattullah (`L0224020`)
 - Michael Christian Shan Geraldo (`L0224035`)
 - Maulana Naufal Habibie (`L0224051`)
