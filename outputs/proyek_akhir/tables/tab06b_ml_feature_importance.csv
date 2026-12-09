@@ -1,0 +1,30 @@
+Model,FeatureSet,Target,Fitur,Nilai_Mentah,Kepentingan_Relatif,Metrik_Penting
+M1: Ridge,F3_lengkap,diff,lag_1,-3.6339716137010143,0.2398971761523804,|Koefisien Standar| ternormalisasi
+M1: Ridge,F3_lengkap,diff,week_sin,3.202950342728907,0.21144324289160016,|Koefisien Standar| ternormalisasi
+M1: Ridge,F3_lengkap,diff,diff_1,-1.8827380609261541,0.12428923290096823,|Koefisien Standar| ternormalisasi
+M1: Ridge,F3_lengkap,diff,lag_2,-1.7532814947135797,0.11574313844285795,|Koefisien Standar| ternormalisasi
+M1: Ridge,F3_lengkap,diff,roll_mean_4,-1.414744805955012,0.09339458862178619,|Koefisien Standar| ternormalisasi
+M1: Ridge,F3_lengkap,diff,roll_std_4,1.0977217357861941,0.07246626352922958,|Koefisien Standar| ternormalisasi
+M1: Ridge,F3_lengkap,diff,lag_3,1.0275689100779593,0.06783511431412173,|Koefisien Standar| ternormalisasi
+M1: Ridge,F3_lengkap,diff,roll_std_8,-0.5061170918001242,0.033411395033338974,|Koefisien Standar| ternormalisasi
+M1: Ridge,F3_lengkap,diff,week_cos,0.4793796557444483,0.03164631921845694,|Koefisien Standar| ternormalisasi
+M1: Ridge,F3_lengkap,diff,lag_4,0.10005416872417791,0.0066050908181857155,|Koefisien Standar| ternormalisasi
+M1: Ridge,F3_lengkap,diff,roll_mean_8,0.049510425190173304,0.0032684380770739486,|Koefisien Standar| ternormalisasi
+M2: Random Forest,F2_kalender,level,week_sin,0.30320027208385014,0.30320027208385014,Mean Decrease in Impurity (MDI)
+M2: Random Forest,F2_kalender,level,lag_1,0.15356418809130476,0.15356418809130476,Mean Decrease in Impurity (MDI)
+M2: Random Forest,F2_kalender,level,roll_mean_4,0.15017208822308006,0.15017208822308006,Mean Decrease in Impurity (MDI)
+M2: Random Forest,F2_kalender,level,roll_mean_8,0.10535931067603646,0.10535931067603646,Mean Decrease in Impurity (MDI)
+M2: Random Forest,F2_kalender,level,lag_3,0.07797429511288308,0.07797429511288308,Mean Decrease in Impurity (MDI)
+M2: Random Forest,F2_kalender,level,roll_std_4,0.07182613146019866,0.07182613146019866,Mean Decrease in Impurity (MDI)
+M2: Random Forest,F2_kalender,level,lag_2,0.06300397350561701,0.06300397350561701,Mean Decrease in Impurity (MDI)
+M2: Random Forest,F2_kalender,level,lag_4,0.0419452930185584,0.0419452930185584,Mean Decrease in Impurity (MDI)
+M2: Random Forest,F2_kalender,level,week_cos,0.03295444782847133,0.03295444782847133,Mean Decrease in Impurity (MDI)
+M3: XGBoost,F2_kalender,level,week_sin,0.4147849380970001,0.4147849380970001,Gain-based Feature Importance
+M3: XGBoost,F2_kalender,level,roll_mean_4,0.13811644911766052,0.13811644911766052,Gain-based Feature Importance
+M3: XGBoost,F2_kalender,level,lag_1,0.10137082636356354,0.10137082636356354,Gain-based Feature Importance
+M3: XGBoost,F2_kalender,level,lag_3,0.06869833916425705,0.06869833916425705,Gain-based Feature Importance
+M3: XGBoost,F2_kalender,level,roll_std_4,0.06607726216316223,0.06607726216316223,Gain-based Feature Importance
+M3: XGBoost,F2_kalender,level,lag_4,0.06187378242611885,0.06187378242611885,Gain-based Feature Importance
+M3: XGBoost,F2_kalender,level,week_cos,0.05568060278892517,0.05568060278892517,Gain-based Feature Importance
+M3: XGBoost,F2_kalender,level,roll_mean_8,0.05071980133652687,0.05071980133652687,Gain-based Feature Importance
+M3: XGBoost,F2_kalender,level,lag_2,0.04267803207039833,0.04267803207039833,Gain-based Feature Importance

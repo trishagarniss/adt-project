@@ -1,0 +1,6 @@
+Metode_Dekomposisi,Param_Efektif,F_T,F_S,SD_Residu,N_Residu_Nol_1e6,Evaluasi_Metodologis
+"STL Default (seasonal=7, deg=1, robust=True)",,0.48095187246430615,0.935656200509478,2.2719552824683777,86,Gagal: 86/92 residu ~ 0 (overfit 1-2 titik subseries)
+"STL Modifikasi (seasonal=13, deg=0, robust=True)",,0.16560488780404914,0.6944848596332495,5.025873082234782,0,"Parsial: 0 exact-zero, tetapi 12 minggu tunggal (idx 40..51) terserap"
+Harmonik Fourier K=1 + Tren Linier,4.0,0.08308869777376204,0.42973361763937723,6.722613514918091,0,R2=0.395; terlalu kaku untuk asimetri musiman
+Harmonik Fourier K=2 + Tren Linier (Dipilih),6.0,0.08800788576816754,0.4738893031210506,6.45383519104758,0,R2=0.442; parsimonious & bebas artefak nol
+Harmonik Fourier K=3 + Tren Linier,8.0,0.08748991227878555,0.48603406856951614,6.3735977315233106,0,R2=0.456; tambahan K=3 marginal (+0.014)

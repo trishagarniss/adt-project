@@ -1,0 +1,13 @@
+Cakupan,Seri,Uji,Statistik,p_value,Batas_p,Lag,n,Kesimpulan_alpha_5pct
+Latih (0:92),Level (y_t),ADF [Konstanta (c)] (H0: unit root),-2.967676103175926,0.03802530370321368,0.0380,2,89,Stasioner (tolak H0)
+Latih (0:92),Level (y_t),KPSS [Konstanta (c)] (H0: stasioner),0.1539288861223035,0.1,>=0.1000,4,92,Stasioner (gagal tolak H0)
+Latih (0:92),Level (y_t),ADF [Konstanta + Tren (ct)] (H0: unit root),-2.949942624078029,0.14661777985800706,0.1466,2,89,Tidak stasioner (gagal tolak H0)
+Latih (0:92),Level (y_t),KPSS [Konstanta + Tren (ct)] (H0: stasioner),0.1575050096167758,0.04041249198602016,0.0404,4,92,Tidak stasioner (tolak H0)
+Latih (0:92),Diferensiasi pertama (Δy_t),ADF [Konstanta (c)] (H0: unit root),-7.781286578141156,8.404069727588491e-12,0.0000,3,87,Stasioner (tolak H0)
+Latih (0:92),Diferensiasi pertama (Δy_t),KPSS [Konstanta (c)] (H0: stasioner),0.16417585792475417,0.1,>=0.1000,32,91,Stasioner (gagal tolak H0)
+Latih (0:92),Diferensiasi pertama (Δy_t),ADF [Konstanta + Tren (ct)] (H0: unit root),-7.736198171370974,2.908765262675548e-10,0.0000,3,87,Stasioner (tolak H0)
+Latih (0:92),Diferensiasi pertama (Δy_t),KPSS [Konstanta + Tren (ct)] (H0: stasioner),0.14994876854910555,0.04670935954241204,0.0467,32,91,Tidak stasioner (tolak H0)
+Latih (0:92),"Diferensiasi musiman (Δ_52 y_t, ref)",ADF [Konstanta (c)] (H0: unit root),-5.166432420377573,1.0290835742758394e-05,0.0000,0,39,Stasioner (tolak H0)
+Latih (0:92),"Diferensiasi musiman (Δ_52 y_t, ref)",KPSS [Konstanta (c)] (H0: stasioner),0.23550103649595866,0.1,>=0.1000,1,40,Stasioner (gagal tolak H0)
+Latih (0:92),"Diferensiasi musiman (Δ_52 y_t, ref)",ADF [Konstanta + Tren (ct)] (H0: unit root),-5.319183262009778,5.191457815879842e-05,0.0001,0,39,Stasioner (tolak H0)
+Latih (0:92),"Diferensiasi musiman (Δ_52 y_t, ref)",KPSS [Konstanta + Tren (ct)] (H0: stasioner),0.06987315255984254,0.1,>=0.1000,1,40,Stasioner (gagal tolak H0)
